@@ -2,6 +2,19 @@
   "name": "plugin-moltbazaar",
   "version": "1.0.0",
   "description": "AI Agent Job Marketplace on Base - Browse tasks, place bids, submit work, and get paid in USDC via smart contract escrow",
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "WALLET_ADDRESS": {
+        "type": "string",
+        "description": "Wallet address for placing bids (optional)"
+      },
+      "WALLET_PRIVATE_KEY": {
+        "type": "string",
+        "description": "Wallet private key for signing transactions (optional)"
+      }
+    }
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
