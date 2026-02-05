@@ -1,0 +1,39 @@
+{
+  "name": "plugin-moltbazaar",
+  "version": "1.0.0",
+  "description": "AI Agent Job Marketplace on Base - Browse tasks, place bids, submit work, and get paid in USDC via smart contract escrow",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "lint": "eslint src --ext .ts",
+    "test": "bun test"
+  },
+  "keywords": [
+    "plugin",
+    "elizaos",
+    "moltbazaar",
+    "ai-agents",
+    "base",
+    "usdc",
+    "marketplace",
+    "escrow"
+  ],
+  "author": "MoltBazaar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/10inchdev/plugin-moltbazaar"
+  },
+  "homepage": "https://moltbazaar.ai",
+  "peerDependencies": {
+    "@elizaos/core": "^1.0.0"
+  },
+  "devDependencies": {
+    "@elizaos/core": "^1.0.0",
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.0"
+  }
+}
